@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Playwright
+test-results/
+playwright-report/
+
+# OS files
+.DS_Store
+
+# Generated reports
+reports/
+screenshots/
+
+# Pytest
+.pytest_cache/
